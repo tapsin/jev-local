@@ -1,0 +1,44 @@
+# JEV-Local Remotion Tanıtıcı Video Anlatı Taslağı
+# (Türkçe Subtitle Outline - Remotion Explainery)
+
+# Başlık: JEV-Local - Sistem-1 Karar Motoru
+
+# 0:00 - 0:15 | Giriş
+🎬 Görsel: JEV-Local logo + proje tarzı görseli
+📝 "JEV-Local, TypefAI's JEV sistem-1 karar motorunu yerel LLM olarak taklit eden hafif bir Python kütüphanesidir."
+
+# 0:15 - 0:30 | Ne İşe Yarar?
+🎬 Görsel: Karar mekanizması, düşünce blokları, JSON çıktıları
+📝 "Özel bir OpenAI uyumlu REST arayüzü sunar. `{choice, probabilities, confidence}` formatında yapılandırılmış yapılandırılmış çıkışları sağlar."
+
+# 0:30 - 1:00 | Temel Özellikler
+🎬 Görsel: Lama.cpp, Ollama, vLLM simgeleri
+📝 "Birden fazla soru tek bir çağrı içinde sorabilirsiniz. Ollama, vLLM ve llama.cpp gibi sunucularla çalışır."
+
+# 1:00 - 1:30 | Yapısal Avantajlar
+🎬 Görsel: JSON output format, structured decision flowchart
+📝 "Sadece JSON çıktı döner: `{choice, probabilities, confidence}`. Bu, kararların güvenliğini ve otomasyonunu artırır."
+
+# 1:30 - 2:00 | Teknik Detaylar
+🎬 Görsel: Backend detektörü, port otomatik ayıklama
+📝 "Sistemin otomatik olarak sunucunun portunu algılar. GPU desteği için 8-24 VRAM destekli."
+
+# 2:00 - 2:30 | Performans
+🎬 Görsel: RAM, GPU, disk gereksinim grafikleri
+📝 "16-32 GB RAM, 8-24 VRAM GPU ve 20+ GB boş disk gereklidir. Hızlı kararlar: 70-500ms."
+
+# 2:30 - 3:00 | Kullanım Senaryoları
+🎬 Görsel: Editör/ajan paneli, sistem-1 karar motoru simgesi
+📝 "Editör/ajan ajanları için yapılandırılmış. Sistem-1 karar motoru taklit eder."
+
+# 3:00 - 3:30 | Avantajlar
+🎬 Görsel: Kalite çizeli şema, zamanlama diagramı
+📝 "GPU gerektirmez ama çok yavaştır. CPU-only çalışır ama 3-10 saniye/karar süresi olabilir."
+
+# 3:30 - 4:00 | Sonuç ve Çağrışım
+🎬 Görsel: JEV-Local logo + sonraki adımlar
+📝 "JEV-Local, yerel LLM'lerin yapılandırılmış karar mekanizmalarını sunar. OpenAI REST arayüzü ve custom port desteğiyle entegre edilebilir."
+
+# 4:00 - 4:15 | Bitiş
+🎬 Görsel: Proje web sitesi ve contact
+📝 "Detaylı bilgi için JEV-Local repo ve README'ye bakın."

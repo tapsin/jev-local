@@ -272,22 +272,21 @@ LLAMA="fail"; curl -s http://localhost:8080/health >/dev/null 2>&1 && LLAMA="ok"
 OLLAMA="fail"; curl -s http://localhost:11434/api/tags >/dev/null 2>&1 && OLLAMA="ok"
 LMST="fail"; curl -s http://localhost:1234/v1/models >/dev/null 2>&1 && LMST="ok"
 
-cd ~/jev-local 2>/dev/null
-GIT_ST=$(git status --porcelain 2>/dev/null | wc -l)
-GIT_BR=$(git branch --show-current 2>/dev/null)
+JEV_REPO="$HOME/jev-local"
+GIT_ST=$(git -C "$JEV_REPO" status --porcelain 2>/dev/null | wc -l)
+GIT_BR=$(git -C "$JEV_REPO" branch --show-current 2>/dev/null)
 
 clear
 echo -e "${BLUE}"
 cat << 'EOF'
-    ██╗  ██╗ █████╗ ██████╗ ███████╗
-    ██║  ██║██╔══██╗██╔══██╗██╔════╝
-    ███████║███████║██████╔╝█████╗  
-    ██╔══██║██╔══██║██╔══██╗██╔══╝  
-    ██║  ██║██║  ██║██║  ██║███████╗
-    ╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝╚══════╝
-          JEV-Local Environment
+  ▄▄▄▄▄▄▄     ▄▄      ▄▄▄▄▄▄     ▄▄▄▄▄     ▄▄▄▄▄▄   ▄▄     ▄▄▄ 
+ █▀▀██▀▀▀▀  ▄█▀▀█▄   █▀██▀▀▀█▄  ██▀▀▀▀█▄  █▀ ██     ██▄   ██▀  
+    ██      ██  ██     ██▄▄▄█▀  ▀██▄  ▄▀     ██     ███▄  ██   
+    ██      ██▀▀██     ██▀▀▀      ▀██▄▄      ██     ██ ▀█▄██   
+    ██    ▄ ██  ██   ▄ ██       ▄   ▀██▄     ██     ██   ▀██   
+    ▀██▄  ▀██▀  ▀█▄█ ▀██▀       ▀██████▀   ▄▄██▄▄ ▀██▀    ██
 EOF
-echo -e "${NC}  ${YELLOW}Developer: TAPSIN${NC} | ${CYAN}github.com/tapsin/jev-local${NC}\n"
+echo -e "${NC}  ${YELLOW}Developer: TAPSIN${NC} | ${CYAN}github.com/tapsin/${NC}\n"
 
 print_header "System"
 print_status ok Hostname "$HOSTNAME"
